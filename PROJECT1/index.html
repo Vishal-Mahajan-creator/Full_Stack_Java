@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css?family=Parisienne|Quicksand&display=swap");
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: linear-gradient(
+          132deg,
+          rgb(0, 103, 154) 0%,
+          rgb(0, 173, 239) 100%
+        );
+        font-family: "Quicksand", sans-serif;
+        color: #fff;
+      }
+
+      .container {
+        min-height: 90vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .lead {
+        margin: 20px 0;
+      }
+
+      .header-bar {
+        position: relative;
+        width: 90%;
+        min-width: 300px;
+        height: 50px;
+        list-style: none;
+
+        border: 10px solid transparent;
+        border-top: 10px solid #fffa;
+        border-left: 10px solid #fffa;
+        box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.25) inset;
+      }
+
+      .header-bar::after {
+        content: "";
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        width: 30%;
+        height: 49px;
+        border: 10px solid transparent;
+        border-bottom: 10px solid #fffa;
+        border-right: 10px solid #fffa;
+        transition: 0.3s linear all;
+      }
+
+      .header-bar > .logo {
+        position: absolute;
+        top: 50%;
+        left: 10px;
+        transform: translateY(-50%);
+        color: #fffc;
+        font-family: "Parisienne", cursive;
+        font-size: 24px;
+        cursor: default;
+        user-select: none;
+      }
+
+      .slider-menu {
+        position: absolute;
+        top: 0;
+        right: 0;
+        display: flex;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        z-index: 1;
+      }
+
+      .slider-menu > li {
+        display: inline-flex;
+        padding: 14px;
+        margin-left: 2px;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.3s linear all;
+        user-select: none;
+      }
+      .slider-menu > li > a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .slider-menu > li:hover,
+      .slider-menu > li:hover > a {
+        color: #faa;
+      }
+      .slider-menu > li:hover {
+        color: #faa;
+        box-shadow: 0 50px 5px rgba(0, 0, 0, 0.15) inset;
+      }
+
+      footer {
+        width: 100%;
+        background: #1b1b1b;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+        font-family: "Quicksand", sans-serif;
+      }
+
+      footer a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 10px;
+        transition: color 0.3s;
+      }
+
+      footer a:hover {
+        color: #faa;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <p class="lead">Just my entry in yet another CodePen challenge.</p>
+      <div class="header-bar">
+        <h1 class="logo">Brain Boost</h1>
+        <ul class="slider-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About us!</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactus.html">Contact us</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+      <section
+        style="
+          max-width: 400px;
+          margin: 40px auto;
+          padding: 25px;
+          background: rgba(255, 255, 255, 0.25);
+          border-radius: 10px;
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+          font-family: 'Quicksand', sans-serif;
+          color: #fff;
+          backdrop-filter: blur(10px);
+        "
+      >
+        <h2 style="text-align: center; margin-bottom: 20px">
+          Login to BrainBoost
+        </h2>
+
+        <form
+          action="dashboard.html"
+          method="get"
+          style="display: flex; flex-direction: column; gap: 12px"
+        >
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            style="padding: 10px; border: none; border-radius: 5px"
+          />
+
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            style="padding: 10px; border: none; border-radius: 5px"
+          />
+
+          <button
+            type="submit"
+            style="
+              padding: 10px;
+              background-color: #27ae60;
+              border: none;
+              color: white;
+              border-radius: 5px;
+              font-size: 16px;
+            "
+          >
+            Login
+          </button>
+        </form>
+
+        <p style="text-align: center; margin-top: 16px">
+          Don't have an account?
+          <a href="sighnup.html" style="color: #fff; text-decoration: underline"
+            >Sign Up</a
+          >
+        </p>
+      </section>
+    </div>
+
+    <!-- Styled Footer -->
+
+    <footer>
+      <div>
+        <p>
+          <strong>BrainBoost</strong> &copy; 2025 | Empowering Minds, Enhancing
+          Lives
+        </p>
+        <p>
+          <a href="#privacy">Privacy Policy</a> |
+          <a href="#terms">Terms of Service</a> |
+          <a href="#contact">Contact Us</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback - Brain Boost</title>
+  <link href="https://fonts.googleapis.com/css?family=Parisienne|Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(132deg, rgb(0, 103, 154) 0%, rgb(0, 173, 239) 100%);
+      color: #fff;
+    }
+
+    .header-bar {
+      position: relative;
+      width: 90%;
+      min-width: 300px;
+      height: 50px;
+      border: 10px solid transparent;
+      border-top: 10px solid #fffa;
+      border-left: 10px solid #fffa;
+      box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.25) inset;
+      margin: 20px auto;
+    }
+
+    .header-bar::after {
+      content: '';
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      width: 30%;
+      height: 49px;
+      border: 10px solid transparent;
+      border-bottom: 10px solid #fffa;
+      border-right: 10px solid #fffa;
+      transition: 0.3s linear all;
+    }
+
+    .logo {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #fffc;
+      font-family: 'Parisienne', cursive;
+      font-size: 24px;
+      cursor: default;
+    }
+
+    .slider-menu {
+      position: absolute;
+      top: 0;
+      right: 0;
+      display: flex;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      z-index: 1;
+    }
+
+    .slider-menu > li {
+      display: inline-flex;
+      padding: 14px;
+      margin-left: 2px;
+      cursor: pointer;
+      transition: 0.3s linear all;
+    }
+
+    .slider-menu > li > a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .slider-menu > li:hover,
+    .slider-menu > li:hover > a {
+      color: #faa;
+      box-shadow: 0 50px 5px rgba(0, 0, 0, 0.15) inset;
+    }
+
+    .feedback-section {
+      max-width: 600px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.25);
+      padding: 40px;
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .feedback-section h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .feedback-section form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .feedback-section input,
+    .feedback-section textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .feedback-section button {
+      padding: 12px;
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .feedback-section button:hover {
+      background-color: #219150;
+    }
+
+    footer {
+      width: 100%;
+      background: #1b1b1b;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #faa;
+    }
+  </style>
+</head>
+<body>
+  <div class="header-bar">
+    <h1 class="logo">Brain Boost</h1>
+    <ul class="slider-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="aboutus.html">About us!</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </div>
+
+  <section class="feedback-section">
+    <h2>We Value Your Feedback</h2>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="feedback" rows="5" placeholder="Write your feedback here..." required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </section>
+
+  <footer>
+    <div>
+      <p><strong>Brain Boost</strong> &copy; 2025 | Empowering Minds, Enhancing Lives</p>
+      <p>
+        <a href="#privacy">Privacy Policy</a> |
+        <a href="#terms">Terms of Service</a> |
+        <a href="contact.html">Contact Us</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

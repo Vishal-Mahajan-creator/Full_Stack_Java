@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doremon</title>
+    <style>
+      body {
+        background-image: radial-gradient(circle, orange, violet, red);
+        background-size: cover;
+      }
+      .Doremon {
+        /* display: flex;
+            margin:auto; */
+        margin-top: 100px;
+      }
+      .face_blue {
+        display: flex;
+        margin: auto;
+        /* align-content: center;
+            justify-content: center; */
+        height: 600px;
+        width: 600px;
+        background-color: rgb(25, 182, 235);
+        border-radius: 50%;
+        border: solid black 5px;
+      }
+      .face_white {
+        display: flex;
+        margin: auto;
+        height: 500px;
+        width: 500px;
+        background-color: white;
+        margin-bottom: 0%;
+        border-radius: 50%;
+      }
+      .maineye {
+        display: flex;
+        gap: 120px;
+        /* justify-content: space-around;
+            flex-direction: row; */
+      }
+      .eye1 {
+        margin-top: -2%;
+        margin-left: 10%;
+        height: 190px;
+        background-color: white;
+        width: 150px;
+        border: solid black 5px;
+        border-radius: 50%;
+      }
+      .eye2 {
+        /* margin-top: 0%;
+            margin-right: 30%; */
+        margin-top: -2%;
+        height: 190px;
+        background-color: white;
+        width: 150px;
+        border: solid black 5px;
+        border-radius: 50%;
+      }
+      .eye_center {
+        margin: auto;
+        margin-top: 100px;
+        border: solid black 5px;
+        height: 20px;
+        width: 20px;
+        background-color: black;
+
+        border-radius: 100%;
+      }
+      .nose {
+        margin-top: 200px;
+        margin-left: -460px;
+        height: 30px;
+        width: 30px;
+        background-color: red;
+        border-radius: 100%;
+        border: solid black 5px;
+      }
+      .smile {
+        margin-top: 200px;
+        margin-left: -160px;
+        height: 200px;
+        width: 290px;
+        border-radius: 50%;
+        border-bottom: 5px solid black;
+      }
+      .main_mishir {
+        display: flex;
+        flex-direction: column;
+        height: 200px;
+        width: 250px;
+      }
+      .mishi1r {
+        border-bottom: 3px solid rgb(0, 0, 0);
+        margin-top: 190px;
+        rotate: -10deg;
+      }
+      .mishi2r {
+        border-bottom: 3px solid black;
+        margin-top: 40px;
+        rotate: 0deg;
+      }
+      .mishi3r {
+        border-bottom: 3px solid black;
+        margin-top: 40px;
+        rotate: 10deg;
+      }
+
+      .mishi1l {
+        height: 200px;
+        width: 250px;
+        margin-top: 90px;
+        border-bottom: 3px solid black;
+        margin-left: -890px;
+        rotate: -10deg;
+      }
+      .mishi2l {
+        height: 200px;
+        width: 250px;
+        margin-top: -290px;
+        border-bottom: 3px solid black;
+        margin-left: -850px;
+        rotate: 10deg;
+      }
+      .mishi3l {
+        height: 200px;
+        width: 250px;
+        margin-top: -160px;
+        border-bottom: 3px solid black;
+        margin-left: -870px;
+      }
+      .loverbody {
+        display: flex;
+        margin: auto;
+      }
+      .redband {
+        height: 30px;
+        width: 300px;
+        background-color: red;
+        border: 3px solid black;
+        margin: auto;
+        margin-top: -30px;
+        border-radius: 20px;
+      }
+      .bell {
+        height: 60px;
+        width: 60px;
+        background-color: yellow;
+        border: 3px solid black;
+        /* margin-left: -180px; */
+        border-radius: 50%;
+        margin: auto;
+        margin-top: -330px;
+      }
+      .bellhole {
+        height: 20px;
+        width: 20px;
+        background-color: yellow;
+        border: 3px solid black;
+        margin: auto;
+        margin-bottom: -1px;
+        /* margin-left: -180px; */
+        border-radius: 50%;
+      }
+      .loverbody_blue {
+        height: 500px;
+        width: 600px;
+        background-color: rgb(25, 182, 235);
+        border: 3px solid black;
+        margin: auto;
+        border-radius: 40%;
+      }
+      .loverbody_white {
+        height: 400px;
+        width: 450px;
+        background-color: white;
+        border-radius: 50%;
+        border: 3px solid black;
+        margin: auto;
+      }
+      .pocket {
+        height: 150px;
+        width: 250px;
+        background-color: white;
+        border: 3px solid black;
+        border-bottom-left-radius: 50%;
+        border-bottom-right-radius: 50%;
+        margin-top: 160px;
+        margin-left: 105px;
+        border-top: none 3px solid black;
+      }
+
+      .handleft,
+      .handright {
+        height: 170px;
+        width: 90px;
+        background-color: rgb(25, 182, 235);
+        border: 3px solid black;
+        border-radius: 20px;
+      }
+      .handleft {
+        margin-top: -300px;
+        margin-left: -50px;
+        rotate: 30deg;
+      }
+      .handright {
+        margin-top: -180px;
+        margin-left: 560px;
+
+        rotate: -30deg;
+      }
+      .hand1,
+      .hand2 {
+        height: 130px;
+        width: 130px;
+        background-color: white;
+        border: 3px solid black;
+        border-radius: 50%;
+      }
+      .hand1 {
+        margin-top: 150px;
+        margin-left: -20px;
+      }
+      .hand2 {
+        margin-top: 150px;
+        margin-left: -20px;
+        /* margin-bottom: -540px; */
+      }
+      .leg1,
+      .leg2 {
+        height: 70px;
+        width: 200px;
+        background-color: white;
+        border: 3px solid black;
+        border-radius: 30px;
+      }
+      .main_leg {
+        display: flex;
+        flex-direction: row;
+      }
+      .leg1 {
+        margin-top: 210px;
+        margin-left: 100px;
+      }
+      .leg2 {
+        margin-top: 210px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="Doremon">
+      <div class="face_blue">
+        <div class="face_white">
+          <div class="maineye">
+            <div class="eye1"><div class="eye_center"></div></div>
+            <div class="eye2"><div class="eye_center"></div></div>
+          </div>
+          <div class="main_mishir">
+            <div class="mishi1r"></div>
+            <div class="mishi2r"></div>
+            <div class="mishi3r"></div>
+          </div>
+          <div class="main_mishil">
+            <div class="mishi1l"></div>
+            <div class="mishi2l"></div>
+            <div class="mishi3l"></div>
+          </div>
+          <div class="nose"></div>
+          <div class="smile"></div>
+        </div>
+      </div>
+      <div class="loverbody">
+        <div class="loverbody_blue">
+          <div class="redband"></div>
+          <div class="loverbody_white">
+            <div class="pocket"></div>
+            <div class="bell">
+              <div class="bellhole"></div>
+            </div>
+          </div>
+          <div class="handleft">
+            <div class="hand1"></div>
+          </div>
+          <div class="handright">
+            <div class="hand2"></div>
+          </div>
+          <div class="main_leg">
+            <div class="leg1"></div>
+            <div class="leg2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

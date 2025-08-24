@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Brain Boost</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Parisienne|Quicksand&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: "Quicksand", sans-serif;
+        background: linear-gradient(
+          132deg,
+          rgb(0, 103, 154) 0%,
+          rgb(0, 173, 239) 100%
+        );
+        color: #fff;
+      }
+
+      .header-bar {
+        position: relative;
+        width: 90%;
+        min-width: 300px;
+        height: 50px;
+        border: 10px solid transparent;
+        border-top: 10px solid #fffa;
+        border-left: 10px solid #fffa;
+        box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.25) inset;
+        margin: 20px auto;
+      }
+
+      .header-bar::after {
+        content: "";
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        width: 30%;
+        height: 49px;
+        border: 10px solid transparent;
+        border-bottom: 10px solid #fffa;
+        border-right: 10px solid #fffa;
+        transition: 0.3s linear all;
+      }
+
+      .logo {
+        position: absolute;
+        top: 50%;
+        left: 10px;
+        transform: translateY(-50%);
+        color: #fffc;
+        font-family: "Parisienne", cursive;
+        font-size: 24px;
+        cursor: default;
+      }
+
+      .slider-menu {
+        position: absolute;
+        top: 0;
+        right: 0;
+        display: flex;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        z-index: 1;
+      }
+
+      .slider-menu > li {
+        display: inline-flex;
+        padding: 14px;
+        margin-left: 2px;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.3s linear all;
+      }
+      .slider-menu > li > a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .slider-menu > li:hover,
+      .slider-menu > li:hover > a {
+        color: #faa;
+      }
+
+      .slider-menu > li:hover {
+        color: #faa;
+        box-shadow: 0 50px 5px rgba(0, 0, 0, 0.15) inset;
+      }
+
+      .about-section {
+        max-width: 800px;
+        margin: 60px auto;
+        background: rgba(255, 255, 255, 0.25);
+        padding: 40px;
+        border-radius: 10px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .about-section h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+
+      .about-section p,
+      .about-section ul {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .about-section ul {
+        margin-left: 20px;
+      }
+
+      footer {
+        width: 100%;
+        background: #1b1b1b;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+        font-family: "Quicksand", sans-serif;
+      }
+
+      footer a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 10px;
+        transition: color 0.3s;
+      }
+
+      footer a:hover {
+        color: #faa;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-bar">
+      <h1 class="logo">Brain Boost</h1>
+      <ul class="slider-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About us!</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html">Contact us</a></li>
+        <li><a href="index.html">Feedback</a></li>
+      </ul>
+    </div>
+
+    <section class="about-section">
+      <h2>About Us</h2>
+      <p>
+        <strong>Brain Boost</strong> is your go-to destination for fun,
+        challenging, and educational quizzes. We believe that learning can be
+        exciting, and we're here to prove it with games and questions that
+        stimulate your brain and help you grow smarter every day.
+      </p>
+
+      <h3>🎯 Our Mission</h3>
+      <p>
+        To create a fun, interactive, and engaging learning experience that
+        helps users sharpen their minds and broaden their knowledge.
+      </p>
+
+      <h3>📚 What We Offer</h3>
+      <ul>
+        <li>Trivia and General Knowledge Quizzes</li>
+        <li>Subject-based Challenges</li>
+        <li>Timed Brain Boost Competitions</li>
+        <li>Leaderboards & Achievement Badges</li>
+      </ul>
+
+      <h3>🚀 Why Choose Brain Boost?</h3>
+      <ul>
+        <li>Gamified Learning Experience</li>
+        <li>New Quizzes Every Day</li>
+        <li>Simple, Clean Interface</li>
+        <li>Great for Students, Professionals & Everyone in Between</li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>
+        <p>
+          <strong>Brain Boost</strong> &copy; 2025 | Empowering Minds, Enhancing
+          Lives
+        </p>
+        <p>
+          <a href="#privacy">Privacy Policy</a> |
+          <a href="#terms">Terms of Service</a> |
+          <a href="#contact">Contact Us</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

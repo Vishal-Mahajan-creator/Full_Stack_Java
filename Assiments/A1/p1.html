@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Making</title>
+    <style>
+      body {
+        background-color: wheat;
+      }
+      h6 {
+        margin-left: 480px;
+        margin-top: -20px;
+      }
+      .f1 {
+        width: 400px;
+        margin: 50px auto;
+        background-color: lavender;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      .submit {
+        width: 60%;
+        align-self: center;
+        padding: 10px;
+        background-color: #007bff;
+        color: white;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      .submit:hover {
+        background-color: rgb(93, 78, 235);
+      }
+      header {
+        padding: 10px;
+        text-align: center;
+        background: #7da2a9;
+        color: white;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: linear-gradient(
+          to right,
+          red,
+          orange,
+          yellow,
+          green,
+          blue,
+          indigo,
+          violet
+        );
+      }
+      footer {
+        background-color: #7da2a9;
+        text-align: center;
+        padding: 2px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        display: inline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <marquee
+        >All our dreams can come true if we have the courage to pursue
+        them.</marquee
+      >
+    </header>
+    <h1 style="text-align: center; margin-top: 100px">
+      <i>&#x2698; 
+        Mahajan Classes</i>
+    </h1>
+    <h6>-We Deliver The Best!</h6>
+    <br /><br /><br />
+    <h2 style="margin-left: 160px; margin-bottom: -30px">
+      Fill this form for Registrtion!
+    </h2>
+    <div class="f1" style="margin-bottom: 200px">
+      <form action="p2.html">
+        Enter Your Name:-<br /><input
+          type="text"
+          id="name"
+          placeholder="Enter your name"
+        /><br />
+        <br />
+        Enter Your Age:-<br /><input
+          type="number"
+          id="age"
+          placeholder="Enter your age"
+        /><br /><br />
+        Enter Your Address:-<br /><input
+          type="text"
+          id="Address"
+          placeholder="Enter your Address"
+        /><br /><br />
+        Enter Your Mobile:-<br /><input
+          type="tel"
+          id="phone"
+          placeholder="Enter your Mobile Number"
+          pattern="[1-9]{1}[0-9]{9}"
+          maxlength="10"
+        /><br /><br />
+        Gender:-<input type="radio" name="gender" value="male" />Male
+        <input type="radio" name="gender" value="fmale" />Female <br /><br />
+        Choose the Cource:-
+        <select>
+          <option value="Full stack java">Full stack java</option>
+          <option value="Powe point">Powe point</option>
+          <option value="Eithical Hacking">Eithical Hacking</option>
+          <option value="DataBase Expert">DataBase Expert</option>
+        </select>
+        <br /><br />
+        Choose resume to upload:-<br /><input
+          type="file"
+          id="file"
+          name="file"
+          multiple
+        />
+        <br /><br />
+        <input type="submit" value="Submit" class="submit" />
+      </form>
+    </div>
+    <footer>
+      <p style="color: white">
+        &copy; 2024 &#x2698;Mahajan Classes . All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colours Splash</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    ul {
+      display: flex;
+      justify-content: center;
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      background-color: aqua;
+    }
+
+    li {
+      margin: 10px;
+      background-color: gold;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    li a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .all {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .Colour {
+      flex: 0 0 calc(50% - 20px); /* Two items per row */
+    }
+
+    .Colour p {
+      height: 200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.5em;
+      font-weight: bold;
+      margin: 0;
+      border-radius: 8px;
+    }
+
+    .red {
+      background-color: red;
+    }
+
+    .yellow {
+      background-color: yellow;
+      color: black;
+    }
+
+    .aqua {
+      background-color: aqua;
+      color: black;
+    }
+
+    .orange {
+      background-color: orange;
+    }
+  </style>
+</head>
+<body>
+  <h1>Colours Splash</h1>
+
+  <ul>
+    <li><a href="#Home" target="_blank">Home</a></li>
+    <li><a href="#About" target="_blank">About</a></li>
+    <li><a href="#Contact" target="_blank">Contact</a></li>
+  </ul>
+
+  <div class="all">
+    <div class="Colour"><p class="red">Red</p></div>
+    <div class="Colour"><p class="yellow">Yellow</p></div>
+    <div class="Colour"><p class="aqua">Aqua</p></div>
+    <div class="Colour"><p class="orange">Orange</p></div>
+  </div>
+</body>
+</html>
